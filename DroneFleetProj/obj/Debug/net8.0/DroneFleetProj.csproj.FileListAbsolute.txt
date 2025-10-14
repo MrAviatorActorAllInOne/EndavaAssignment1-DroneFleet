@@ -1,0 +1,14 @@
+C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\bin\Debug\net8.0\DroneFleetProj.exe
+C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\bin\Debug\net8.0\DroneFleetProj.deps.json
+C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\bin\Debug\net8.0\DroneFleetProj.runtimeconfig.json
+C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\bin\Debug\net8.0\DroneFleetProj.dll
+C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\bin\Debug\net8.0\DroneFleetProj.pdb
+C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\obj\Debug\net8.0\DroneFleetProj.GeneratedMSBuildEditorConfig.editorconfig
+C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\obj\Debug\net8.0\DroneFleetProj.AssemblyInfoInputs.cache
+C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\obj\Debug\net8.0\DroneFleetProj.AssemblyInfo.cs
+C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\obj\Debug\net8.0\DroneFleetProj.csproj.CoreCompileInputs.cache
+C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\obj\Debug\net8.0\DroneFleetProj.dll
+C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\obj\Debug\net8.0\refint\DroneFleetProj.dll
+C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\obj\Debug\net8.0\DroneFleetProj.pdb
+C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\obj\Debug\net8.0\DroneFleetProj.genruntimeconfig.cache
+C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\obj\Debug\net8.0\ref\DroneFleetProj.dll
