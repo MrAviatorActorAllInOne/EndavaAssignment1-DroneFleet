@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\idrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\idrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -19,19 +23,28 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "IDrone.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\IDrone.cs",
+              "RelativeDocumentMoniker": "Models\\IDrone.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\IDrone.cs",
+              "RelativeToolTip": "Models\\IDrone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:24:43.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-14T06:37:49.623Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             }
           ]
         }
