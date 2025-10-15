@@ -8,11 +8,11 @@ namespace DroneFleetProj.Models
 {
     internal interface IDrone
     {
-        void TakeOff();
-        void Land();
-        void Navigate(float latitude, float longitude);
-        void Charge();
-        bool PreFlightCheck();
+        Task TakeOff();
+        Task Land();
+        Task Navigate(float latitude, float longitude);
+        Task ChargeAsync();
+        void PreFlightCheck();
 
     }
 }
