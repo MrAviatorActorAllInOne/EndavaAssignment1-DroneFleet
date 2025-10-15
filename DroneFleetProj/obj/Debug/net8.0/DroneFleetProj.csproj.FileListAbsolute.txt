@@ -12,3 +12,4 @@ C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\obj\Debu
 C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\obj\Debug\net8.0\DroneFleetProj.pdb
 C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\obj\Debug\net8.0\DroneFleetProj.genruntimeconfig.cache
 C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\obj\Debug\net8.0\ref\DroneFleetProj.dll
+C:\Assignments\Assignment_1\EndavaAssignment1-DroneFleet\DroneFleetProj\obj\Debug\net8.0\DroneFleetProj.sourcelink.json

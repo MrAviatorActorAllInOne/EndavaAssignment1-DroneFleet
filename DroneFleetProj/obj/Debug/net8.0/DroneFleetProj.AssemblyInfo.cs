@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DroneFleetProj")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f0eba2c28f4553703bcea4f1f982954cde2b5ac")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c8b842ec314c78fa056ade0d34edaedca85dc519")]
 [assembly: System.Reflection.AssemblyProductAttribute("DroneFleetProj")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DroneFleetProj")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
