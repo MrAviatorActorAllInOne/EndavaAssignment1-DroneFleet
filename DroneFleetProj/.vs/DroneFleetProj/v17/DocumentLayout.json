@@ -7,6 +7,42 @@
       "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\dronebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\dronefleet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\dronefleet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\surveydrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\surveydrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\racingdrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\racingdrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\deliverydrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\deliverydrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\exceptions\\nocargoloadedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:exceptions\\nocargoloadedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\exceptions\\cargoalreadyloadedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:exceptions\\cargoalreadyloadedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\cargo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\cargo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\photo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\photo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\idrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\idrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -33,10 +69,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,71 +78,97 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "DroneNotAirborneException.cs",
-              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\DroneNotAirborneException.cs",
-              "RelativeDocumentMoniker": "Exceptions\\DroneNotAirborneException.cs",
-              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\DroneNotAirborneException.cs",
-              "RelativeToolTip": "Exceptions\\DroneNotAirborneException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "CargoAlreadyLoadedException.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\CargoAlreadyLoadedException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\CargoAlreadyLoadedException.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\CargoAlreadyLoadedException.cs",
+              "RelativeToolTip": "Exceptions\\CargoAlreadyLoadedException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T11:31:24.978Z",
+              "WhenOpened": "2025-10-17T08:26:49.182Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "PreFlightCheckNotCompletedException.cs",
-              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\PreFlightCheckNotCompletedException.cs",
-              "RelativeDocumentMoniker": "Exceptions\\PreFlightCheckNotCompletedException.cs",
-              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\PreFlightCheckNotCompletedException.cs",
-              "RelativeToolTip": "Exceptions\\PreFlightCheckNotCompletedException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABmAAAAAAAAAA==",
+              "Title": "DeliveryDrone.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DeliveryDrone.cs",
+              "RelativeDocumentMoniker": "Models\\DeliveryDrone.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DeliveryDrone.cs",
+              "RelativeToolTip": "Models\\DeliveryDrone.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBwAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T11:20:39.329Z",
+              "WhenOpened": "2025-10-17T08:24:05.642Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "DroneAlreadyAirborneException.cs",
-              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\DroneAlreadyAirborneException.cs",
-              "RelativeDocumentMoniker": "Exceptions\\DroneAlreadyAirborneException.cs",
-              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\DroneAlreadyAirborneException.cs",
-              "RelativeToolTip": "Exceptions\\DroneAlreadyAirborneException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAB6AAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "Cargo.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\Cargo.cs",
+              "RelativeDocumentMoniker": "Models\\Cargo.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\Cargo.cs",
+              "RelativeToolTip": "Models\\Cargo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T10:51:57.582Z",
+              "WhenOpened": "2025-10-17T08:23:15.341Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "DroneAirborneChargingException.cs",
-              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\DroneAirborneChargingException.cs",
-              "RelativeDocumentMoniker": "Exceptions\\DroneAirborneChargingException.cs",
-              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\DroneAirborneChargingException.cs",
-              "RelativeToolTip": "Exceptions\\DroneAirborneChargingException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA9AAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAYwEgAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T11:15:21.047Z",
+              "WhenOpened": "2025-10-14T06:37:49.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RacingDrone.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\RacingDrone.cs",
+              "RelativeDocumentMoniker": "Models\\RacingDrone.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\RacingDrone.cs",
+              "RelativeToolTip": "Models\\RacingDrone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:32:52.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SurveyDrone.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\SurveyDrone.cs",
+              "RelativeDocumentMoniker": "Models\\SurveyDrone.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\SurveyDrone.cs",
+              "RelativeToolTip": "Models\\SurveyDrone.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvwoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:10:42.734Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "IDrone.cs",
-              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\IDrone.cs",
-              "RelativeDocumentMoniker": "Models\\IDrone.cs",
-              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\IDrone.cs",
-              "RelativeToolTip": "Models\\IDrone.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Title": "DroneFleet.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DroneFleet.cs",
+              "RelativeDocumentMoniker": "Models\\DroneFleet.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DroneFleet.cs",
+              "RelativeToolTip": "Models\\DroneFleet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T19:24:43.181Z",
+              "WhenOpened": "2025-10-17T08:04:13.042Z",
               "EditorCaption": ""
             },
             {
@@ -121,7 +179,7 @@
               "RelativeDocumentMoniker": "Models\\DroneBase.cs",
               "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DroneBase.cs",
               "RelativeToolTip": "Models\\DroneBase.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAADAAAAAAAAAAAAAIwBIAAABJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-14T19:35:15.53Z",
               "EditorCaption": ""
@@ -129,6 +187,92 @@
             {
               "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "NoCargoLoadedException.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\NoCargoLoadedException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\NoCargoLoadedException.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\NoCargoLoadedException.cs",
+              "RelativeToolTip": "Exceptions\\NoCargoLoadedException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:27:33.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Photo.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\Photo.cs",
+              "RelativeDocumentMoniker": "Models\\Photo.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\Photo.cs",
+              "RelativeToolTip": "Models\\Photo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:11:46.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DroneNotAirborneException.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\DroneNotAirborneException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\DroneNotAirborneException.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\DroneNotAirborneException.cs",
+              "RelativeToolTip": "Exceptions\\DroneNotAirborneException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T11:31:24.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PreFlightCheckNotCompletedException.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\PreFlightCheckNotCompletedException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\PreFlightCheckNotCompletedException.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\PreFlightCheckNotCompletedException.cs",
+              "RelativeToolTip": "Exceptions\\PreFlightCheckNotCompletedException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T11:20:39.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DroneAlreadyAirborneException.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\DroneAlreadyAirborneException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\DroneAlreadyAirborneException.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\DroneAlreadyAirborneException.cs",
+              "RelativeToolTip": "Exceptions\\DroneAlreadyAirborneException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T10:51:57.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DroneAirborneChargingException.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\DroneAirborneChargingException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\DroneAirborneChargingException.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\DroneAirborneChargingException.cs",
+              "RelativeToolTip": "Exceptions\\DroneAirborneChargingException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T11:15:21.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IDrone.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\IDrone.cs",
+              "RelativeDocumentMoniker": "Models\\IDrone.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\IDrone.cs",
+              "RelativeToolTip": "Models\\IDrone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:24:43.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "LowBatteryException.cs",
               "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Exceptions\\LowBatteryException.cs",
               "RelativeDocumentMoniker": "Exceptions\\LowBatteryException.cs",
@@ -136,12 +280,11 @@
               "RelativeToolTip": "Exceptions\\LowBatteryException.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T10:53:09.903Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-15T10:53:09.903Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 16,
               "Title": "Position.cs",
               "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\Position.cs",
               "RelativeDocumentMoniker": "Models\\Position.cs",
@@ -149,21 +292,7 @@
               "RelativeToolTip": "Models\\Position.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAAABIAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T19:46:48.983Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T06:37:49.623Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T19:46:48.983Z"
             }
           ]
         }

@@ -16,15 +16,14 @@ namespace DroneFleetProj.Models
         protected internal bool IsAirborne { get; set;}
         protected internal Position Position { get; set;}
 
-        protected internal static readonly double MinBatteryThreshold = 10.0;
+        protected internal static readonly double MinBatteryThreshold = 20.0;
         protected internal static readonly double MaxBatteryLevel = 100.0;
         protected internal static readonly double ChargingDurationSeconds = 5.0;
 
         protected internal static readonly double SafeTakeoffOffset = 0.001;
         protected internal static readonly double TakeoffDurationSeconds = 5.0;
 
-        // might be changed later for faster drones
-        protected internal static readonly double NavigationDurationSeconds = 5.0;
+        protected internal virtual double NavigationDurationSeconds { get; set; } = 5.0;
         public static bool PreFlightCheckStatus { get; private set; } = false;
 
         protected DroneBase(string id, string model)
