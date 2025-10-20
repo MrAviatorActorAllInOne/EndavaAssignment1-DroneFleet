@@ -10,7 +10,6 @@ namespace DroneFleetProj.Models
     {
         Task TakeOff();
         Task Land();
-        Task Navigate(float latitude, float longitude);
         Task ChargeAsync();
         void PreFlightCheck();
 

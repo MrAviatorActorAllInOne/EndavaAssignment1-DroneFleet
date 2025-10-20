@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
+using DroneFleetProj;
 using DroneFleetProj.Models;
 using DroneFleetProj.Exceptions;
 
@@ -61,10 +62,10 @@ internal static class Program
         Console.WriteLine("b) Add drone (choose type + name)");
         Console.WriteLine("c) Pre-flight check (polymorphic self-test for all)");
         Console.WriteLine("d) Take off / land a selected drone");
-        Console.WriteLine("e) Set waypoint (Δlat, Δlon) for a selected drone");
-        Console.WriteLine("f) Capability actions");
-        Console.WriteLine("     - SurveyDrone → take photo");
-        Console.WriteLine("     - DeliveryDrone → load/unload cargo");
+        Console.WriteLine("e) Set waypoint (Δlat, Δlon) for a selected drone (requires INavigable)");
+        Console.WriteLine("f) Capability actions (checks interfaces)");
+        Console.WriteLine("     - IPhotoCapture → take photo / photo gallery tools");
+        Console.WriteLine("     - ICargoCarrier → load/unload cargo");
         Console.WriteLine("g) Charge battery of a selected drone");
         Console.WriteLine("h) Exit");
         Console.WriteLine();
@@ -148,10 +149,16 @@ internal static class Program
         var d = ChooseDroneOrNull();
         if (d is null) return;
 
+        if (d is not INavigable nav)
+        {
+            Console.WriteLine("This drone does not support navigation (INavigable).");
+            return;
+        }
+
         double dLat = ReadDouble("Δ Latitude (e.g., 0.001 or -0.001): ");
         double dLon = ReadDouble("Δ Longitude (e.g., 0.001 or -0.001): ");
 
-        await d.Navigate((float)dLat, (float)dLon);
+        await nav.Navigate((float)dLat, (float)dLon);
     }
 
     private static async Task CapabilityActions()
@@ -159,38 +166,83 @@ internal static class Program
         var d = ChooseDroneOrNull();
         if (d is null) return;
 
-        switch (d)
+        // --- Photo / gallery capabilities ---
+        if (d is IPhotoCapture photoCap)
         {
-            case SurveyDrone s:
-                s.TakePhoto();
-                Console.WriteLine("Photo taken.");
-                break;
+            Console.Write("Action [take/gallery]: ");
+            var a = (Console.ReadLine() ?? "").Trim().ToLowerInvariant();
 
-            case DeliveryDrone del:
-                Console.Write("Action [load/unload]: ");
-                var a = (Console.ReadLine() ?? "").Trim().ToLowerInvariant();
-                if (a == "load")
-                {
-                    var w = ReadDouble("Cargo weight (kg): ");
-                    Console.Write("Cargo description: ");
-                    var desc = Console.ReadLine() ?? "";
-                    del.LoadCargo(w, desc);
-                }
-                else if (a == "unload")
-                {
-                    del.UnloadCargo();
-                }
-                else
-                {
-                    Console.WriteLine("Unknown action.");
-                }
-                break;
+            if (a == "take")
+            {
+                photoCap.TakePhoto();
+            }
+            else if (a == "gallery")
+            {
+                Console.Write("Gallery action [summary/between/session]: ");
+                var action = (Console.ReadLine() ?? "").Trim().ToLowerInvariant();
 
-            default:
-                Console.WriteLine("This drone type has no special capability.");
-                break;
+                switch (action)
+                {
+                    case "summary":
+                        photoCap.GetPhotoGalleryCountsBySession();
+                        break;
+
+                    case "between":
+                        {
+                            var start = ReadDateTimeOffset("Start (ISO-8601, e.g., 2025-01-31T14:05:00Z): ");
+                            var end = ReadDateTimeOffset("End   (ISO-8601, e.g., 2025-01-31T14:10:00Z): ");
+                            photoCap.GetPhotoIdsBetween(start, end);
+                            break;
+                        }
+
+                    case "session":
+                        {
+                            var takeoff = ReadDateTimeOffset("Takeoff time (ISO-8601): ");
+                            var landing = ReadDateTimeOffset("Landing time (ISO-8601): ");
+                            photoCap.GetPhotoCountForSession(takeoff, landing);
+                            break;
+                        }
+
+                    default:
+                        Console.WriteLine("Unknown gallery action.");
+                        break;
+                }
+            }
+            else
+            {
+                Console.WriteLine("Unknown action.");
+            }
+
+            await Task.CompletedTask;
+            return;
         }
 
+        // --- Cargo capability ---
+        if (d is ICargoCarrier cargoCap)
+        {
+            Console.Write("Action [load/unload]: ");
+            var a = (Console.ReadLine() ?? "").Trim().ToLowerInvariant();
+            if (a == "load")
+            {
+                var w = ReadDouble("Cargo weight (kg): ");
+                Console.Write("Cargo description: ");
+                var desc = Console.ReadLine() ?? "";
+                cargoCap.LoadCargo(w, desc);
+            }
+            else if (a == "unload")
+            {
+                cargoCap.UnloadCargo();
+            }
+            else
+            {
+                Console.WriteLine("Unknown action.");
+            }
+
+            await Task.CompletedTask;
+            return;
+        }
+
+        Console.WriteLine("This drone does not expose a supported capability (IPhotoCapture/ICargoCarrier).");
         await Task.CompletedTask;
     }
 
@@ -227,17 +279,26 @@ internal static class Program
         }
     }
 
+    private static DateTimeOffset ReadDateTimeOffset(string prompt)
+    {
+        while (true)
+        {
+            Console.Write(prompt);
+            var s = Console.ReadLine();
+            if (DateTimeOffset.TryParse(s, out var val)) return val;
+            Console.WriteLine("Invalid date/time format. Use ISO-8601 (e.g., 2025-01-31T14:05:00Z).");
+        }
+    }
+
     private static string Describe(IDrone d)
     {
-        string type = d switch
-        {
-            SurveyDrone => "Survey",
-            DeliveryDrone => "Delivery",
-            RacingDrone => "Racing",
-            _ => d.GetType().Name
-        };
-        var baseInfo = $"[{type}] {GetId(d)}";
-        return baseInfo;
+        var caps = new List<string>();
+        if (d is INavigable) caps.Add("Nav");
+        if (d is IPhotoCapture) caps.Add("Photo");
+        if (d is ICargoCarrier) caps.Add("Cargo");
+
+        var capsText = caps.Count > 0 ? $" ({string.Join(", ", caps)})" : "";
+        return $"[{d.GetType().Name}] {GetId(d)}{capsText}";
     }
 
     private static string GetId(IDrone d)
@@ -246,4 +307,3 @@ internal static class Program
         return d.GetType().Name;
     }
 }
-
