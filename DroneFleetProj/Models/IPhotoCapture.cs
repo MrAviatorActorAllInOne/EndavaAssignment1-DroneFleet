@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace DroneFleetProj.Models
 {
-    internal interface IPhotoCapture
+    public interface IPhotoCapture
     {
         void TakePhoto();
         void GetPhotoIdsBetween(DateTimeOffset startUtc, DateTimeOffset endUtc);

@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace DroneFleetProj.Models
 {
-    internal class Cargo
+    public class Cargo
     {
         public Guid CargoId { get; private set; }
         public double Weight { get; private set; }

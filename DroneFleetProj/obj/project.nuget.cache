@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "ZhOdZphM+0w=",
+  "dgSpecHash": "zUWcUqWugmo=",
   "success": true,
   "projectFilePath": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\DroneFleetProj.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\ciscru\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.10\\microsoft.extensions.dependencyinjection.9.0.10.nupkg.sha512",
+    "C:\\Users\\ciscru\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.10\\microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512"
+  ],
   "logs": []
 }

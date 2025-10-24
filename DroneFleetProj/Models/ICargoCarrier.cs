@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace DroneFleetProj.Models
 {
-    internal interface ICargoCarrier
+    public interface ICargoCarrier
     {
         double CurrentLoadWeight { get; }
         double MaxLoadCapacity { get; }
