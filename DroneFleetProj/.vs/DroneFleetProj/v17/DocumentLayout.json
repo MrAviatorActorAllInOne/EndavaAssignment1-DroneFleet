@@ -3,44 +3,92 @@
   "WorkspaceRootPath": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\dronefleetconsole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:dronefleetconsole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\inavigable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\inavigable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\services\\icapabilityresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:services\\icapabilityresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\iphotocapture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\iphotocapture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\surveydrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\surveydrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\photo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\photo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\deliverydrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\deliverydrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\services\\capabilityresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:services\\capabilityresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\icargocarrier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\icargocarrier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\racingdrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\racingdrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\composition\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:composition\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\dronecreateargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\dronecreateargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\services\\dronefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:services\\dronefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\services\\idronefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:services\\idronefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\dronekind.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\dronekind.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\idrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\idrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\surveydrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\surveydrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\adapters\\navigableadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:adapters\\navigableadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\dronefleet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\dronefleet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\cargo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\cargo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\services\\icargoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:services\\icargoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\deliverydrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\deliverydrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\dronebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\dronebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\idrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\idrone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\models\\photo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:models\\photo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\services\\iphotocaptureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:services\\iphotocaptureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\adapters\\cargocarrieradapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:adapters\\cargocarrieradapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|c:\\assignments\\assignment_1\\endavaassignment1-dronefleet\\dronefleetproj\\adapters\\photocaptureadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD06872-01C6-47C9-AE16-5E1E5F782F3A}|DroneFleetProj.csproj|solutionrelative:adapters\\photocaptureadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,97 +98,198 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "DeliveryDrone.cs",
-              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DeliveryDrone.cs",
-              "RelativeDocumentMoniker": "Models\\DeliveryDrone.cs",
-              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DeliveryDrone.cs",
-              "RelativeToolTip": "Models\\DeliveryDrone.cs",
-              "ViewState": "AgIAAG0AAAAAAAAAAADwvxwAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "ICapabilityResolver.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Services\\ICapabilityResolver.cs",
+              "RelativeDocumentMoniker": "Services\\ICapabilityResolver.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Services\\ICapabilityResolver.cs",
+              "RelativeToolTip": "Services\\ICapabilityResolver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T07:35:46.054Z",
+              "WhenOpened": "2025-10-24T06:49:07.677Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Photo.cs",
-              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\Photo.cs",
-              "RelativeDocumentMoniker": "Models\\Photo.cs",
-              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\Photo.cs",
-              "RelativeToolTip": "Models\\Photo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "DroneKind.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DroneKind.cs",
+              "RelativeDocumentMoniker": "Models\\DroneKind.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DroneKind.cs",
+              "RelativeToolTip": "Models\\DroneKind.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T08:00:04.086Z",
+              "WhenOpened": "2025-10-24T06:32:05.99Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IPhotoCapture.cs",
-              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\IPhotoCapture.cs",
-              "RelativeDocumentMoniker": "Models\\IPhotoCapture.cs",
-              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\IPhotoCapture.cs",
-              "RelativeToolTip": "Models\\IPhotoCapture.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T07:49:04.492Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 10,
               "Title": "SurveyDrone.cs",
               "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\SurveyDrone.cs",
               "RelativeDocumentMoniker": "Models\\SurveyDrone.cs",
               "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\SurveyDrone.cs",
               "RelativeToolTip": "Models\\SurveyDrone.cs",
-              "ViewState": "AgIAAKYAAAAAAAAAAAAcwKsAAAA0AAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAawAkAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T07:36:08.806Z",
+              "WhenOpened": "2025-10-23T19:29:58.091Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "RacingDrone.cs",
-              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\RacingDrone.cs",
-              "RelativeDocumentMoniker": "Models\\RacingDrone.cs",
-              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\RacingDrone.cs",
-              "RelativeToolTip": "Models\\RacingDrone.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "ServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Composition\\ServiceRegistration.cs",
+              "RelativeDocumentMoniker": "Composition\\ServiceRegistration.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Composition\\ServiceRegistration.cs",
+              "RelativeToolTip": "Composition\\ServiceRegistration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwBkAAABNAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T07:35:43.654Z",
+              "WhenOpened": "2025-10-23T18:18:38.197Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Title": "DroneFleetConsole.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\DroneFleetConsole.cs",
+              "RelativeDocumentMoniker": "DroneFleetConsole.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\DroneFleetConsole.cs",
+              "RelativeToolTip": "DroneFleetConsole.cs",
+              "ViewState": "AgIAAAwBAAAAAAAAAAAkwNQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T06:37:49.623Z",
+              "WhenOpened": "2025-10-23T19:21:51.628Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 2,
+              "Title": "CapabilityResolver.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Services\\CapabilityResolver.cs",
+              "RelativeDocumentMoniker": "Services\\CapabilityResolver.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Services\\CapabilityResolver.cs",
+              "RelativeToolTip": "Services\\CapabilityResolver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:50:00.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "ICargoCarrier.cs",
               "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\ICargoCarrier.cs",
               "RelativeDocumentMoniker": "Models\\ICargoCarrier.cs",
               "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\ICargoCarrier.cs",
               "RelativeToolTip": "Models\\ICargoCarrier.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T08:26:05.304Z",
+              "WhenOpened": "2025-10-23T19:33:50.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DroneCreateArgs.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DroneCreateArgs.cs",
+              "RelativeDocumentMoniker": "Models\\DroneCreateArgs.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DroneCreateArgs.cs",
+              "RelativeToolTip": "Models\\DroneCreateArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:32:56.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDroneFactory.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Services\\IDroneFactory.cs",
+              "RelativeDocumentMoniker": "Services\\IDroneFactory.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Services\\IDroneFactory.cs",
+              "RelativeToolTip": "Services\\IDroneFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:33:42.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DroneFactory.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Services\\DroneFactory.cs",
+              "RelativeDocumentMoniker": "Services\\DroneFactory.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Services\\DroneFactory.cs",
+              "RelativeToolTip": "Services\\DroneFactory.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA3wBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:34:08.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CargoCarrierAdapter.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Adapters\\CargoCarrierAdapter.cs",
+              "RelativeDocumentMoniker": "Adapters\\CargoCarrierAdapter.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Adapters\\CargoCarrierAdapter.cs",
+              "RelativeToolTip": "Adapters\\CargoCarrierAdapter.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA0wAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:25:26.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IPhotoCaptureService.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Services\\IPhotoCaptureService.cs",
+              "RelativeDocumentMoniker": "Services\\IPhotoCaptureService.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Services\\IPhotoCaptureService.cs",
+              "RelativeToolTip": "Services\\IPhotoCaptureService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:29:43.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DroneFleet.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DroneFleet.cs",
+              "RelativeDocumentMoniker": "Models\\DroneFleet.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DroneFleet.cs",
+              "RelativeToolTip": "Models\\DroneFleet.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:33:38.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxQAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:13:04.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NavigableAdapter.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Adapters\\NavigableAdapter.cs",
+              "RelativeDocumentMoniker": "Adapters\\NavigableAdapter.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Adapters\\NavigableAdapter.cs",
+              "RelativeToolTip": "Adapters\\NavigableAdapter.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:23:31.49Z",
               "EditorCaption": ""
             },
             {
@@ -151,57 +300,82 @@
               "RelativeDocumentMoniker": "Models\\IDrone.cs",
               "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\IDrone.cs",
               "RelativeToolTip": "Models\\IDrone.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T07:33:48.899Z",
+              "WhenOpened": "2025-10-23T19:33:52.857Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "INavigable.cs",
-              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\INavigable.cs",
-              "RelativeDocumentMoniker": "Models\\INavigable.cs",
-              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\INavigable.cs",
-              "RelativeToolTip": "Models\\INavigable.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAawA8AAAABAAAAAAAAAA==",
+              "DocumentIndex": 18,
+              "Title": "Photo.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\Photo.cs",
+              "RelativeDocumentMoniker": "Models\\Photo.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\Photo.cs",
+              "RelativeToolTip": "Models\\Photo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T07:22:48.99Z",
-              "EditorCaption": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "Orientation": 0,
-      "VerticalTabListWidth": 256,
-      "FloatingWindowState": {
-        "Id": "a6d89d11-767e-4d1d-8b45-4dc0a8126676",
-        "Display": 1,
-        "X": 198,
-        "Y": 208,
-        "Width": 1267,
-        "Height": 545,
-        "WindowState": 0
-      },
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 0,
-          "Children": [
+              "WhenOpened": "2025-10-23T19:30:32.603Z"
+            },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 17,
               "Title": "DroneBase.cs",
               "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DroneBase.cs",
               "RelativeDocumentMoniker": "Models\\DroneBase.cs",
               "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DroneBase.cs",
               "RelativeToolTip": "Models\\DroneBase.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAHcAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T07:22:10.698Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-23T19:30:46.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ICargoService.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Services\\ICargoService.cs",
+              "RelativeDocumentMoniker": "Services\\ICargoService.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Services\\ICargoService.cs",
+              "RelativeToolTip": "Services\\ICargoService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAASwAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:30:53.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DeliveryDrone.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DeliveryDrone.cs",
+              "RelativeDocumentMoniker": "Models\\DeliveryDrone.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\DeliveryDrone.cs",
+              "RelativeToolTip": "Models\\DeliveryDrone.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAASwA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:31:21.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Cargo.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\Cargo.cs",
+              "RelativeDocumentMoniker": "Models\\Cargo.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Models\\Cargo.cs",
+              "RelativeToolTip": "Models\\Cargo.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:31:29.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PhotoCaptureAdapter.cs",
+              "DocumentMoniker": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Adapters\\PhotoCaptureAdapter.cs",
+              "RelativeDocumentMoniker": "Adapters\\PhotoCaptureAdapter.cs",
+              "ToolTip": "C:\\Assignments\\Assignment_1\\EndavaAssignment1-DroneFleet\\DroneFleetProj\\Adapters\\PhotoCaptureAdapter.cs",
+              "RelativeToolTip": "Adapters\\PhotoCaptureAdapter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvxQAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:24:51.627Z"
             }
           ]
         }

@@ -6,12 +6,14 @@ using System.Threading.Tasks;
 
 namespace DroneFleetProj.Models
 {
-    internal interface IDrone
+    public interface IDrone
     {
-        Task TakeOff();
-        Task Land();
-        Task ChargeAsync();
-        void PreFlightCheck();
+        string Id { get; }
+        string Model { get; }
+        double BatteryPercentage { get; }
+        bool IsAirborne { get; }
+        Position Position { get; }
+        bool PreFlightCheckCompleted { get; }
 
     }
 }

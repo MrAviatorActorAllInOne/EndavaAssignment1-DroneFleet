@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace DroneFleetProj.Models
 {
-    internal class DroneFleet
+    public class DroneFleet
     {
         private List<IDrone> drones;
         public List<IDrone> Drones { get { return drones; } }
@@ -20,11 +20,6 @@ namespace DroneFleetProj.Models
         public void RegisterDrone(IDrone _drone)
         {
             drones.Add(_drone);
-        }
-
-        public void RegisterMultipleDrones(IDrone _drones)
-        {
-            drones.AddRange(drones);
         }
     }
 }

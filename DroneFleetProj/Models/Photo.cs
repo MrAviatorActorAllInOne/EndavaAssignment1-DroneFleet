@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace DroneFleetProj.Models
 {
-    internal class Photo
+    public class Photo
     {
         public Guid Id { get; set; }
         public DateTimeOffset TakenAtUtc { get; set; }
